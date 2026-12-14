@@ -72,7 +72,12 @@ export default function RootLayout({
           geistMono.variable
         )}
       >
-        <ThemeProvider attribute="class" defaultTheme="light">
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem={false}
+          storageKey="manjeet-portfolio-theme"
+        >
           <TooltipProvider delayDuration={0}>
             <PikachuBackground />
             <RightConstellationBackground />
