@@ -227,7 +227,7 @@ export const DATA = {
   projects: [
     {
       title: "KgMASAL · Knowledge-Graph Multi-Agent Tutor",
-      href: "https://graphmasal-3.onrender.com/",
+      href: "https://github.com/ManjeetMMIV/GraphMASAL",
       dates: "TCS Research × VNIT CSE (Dr. Praveen Kumar) · IEEE Under Review",
       active: true,
       description:
@@ -241,11 +241,6 @@ export const DATA = {
         "FastAPI",
       ],
       links: [
-        {
-          type: "Live",
-          href: "https://graphmasal-3.onrender.com/",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "GitHub",
           href: "https://github.com/ManjeetMMIV/GraphMASAL",
@@ -399,11 +394,6 @@ export const DATA = {
         "Won First Prize for KgMASAL's dual-layer Neo4j Knowledge Graph and 4-agent LangGraph adaptive tutoring system (+11.6% RAGAS faithfulness, +37.0% precision, IEEE paper under review).",
       image: "/logos/vnit.png",
       links: [
-        {
-          title: "Live Demo",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://graphmasal-3.onrender.com/",
-        },
         {
           title: "GitHub",
           icon: <Icons.github className="h-4 w-4" />,
