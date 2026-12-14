@@ -1,0 +1,18 @@
+---
+title: "KgMASAL: Dual-Layer Knowledge Graph & 5-Stage Corrective Hybrid RAG"
+publishedAt: "2026-11-04"
+updatedAt: "2026-11-04"
+author: "Manjeet Arvind Singh"
+summary: "How we coupled a dual-layer Neo4j graph, 4-agent LangGraph orchestration, CH-RAG, and MSMS-CPO for adaptive STEM tutoring (IEEE paper under review)."
+---
+
+# KgMASAL: Knowledge-Graph-Augmented Multi-Agent Adaptive Learning
+
+Standard LLM tutors lose prerequisite context across long sessions. **KgMASAL** ([GitHub](https://github.com/ManjeetMMIV/GraphMASAL) · [Live Demo](https://graphmasal-3.onrender.com/)) is a research project developed in collaboration with **TCS Research** and **Dr. Praveen Kumar** (Department of Computer Science & Engineering, VNIT Nagpur). It won **First Prize at a National Level AI Hackathon** and is currently an **IEEE paper under review**.
+
+## Engineering Highlights
+
+- **Stateful Dual-Layer Knowledge Graph**: Built on **Neo4j Aura** with 4-agent **LangGraph** orchestration for real-time student mastery tracking and Socratic tutoring.
+- **5-Stage Corrective Hybrid RAG (CH-RAG)**: Combined **HyDE** query expansion and graph reranking, boosting RAGAS **faithfulness by +11.6%** and **precision by +37.0%**.
+- **MSMS-CPO Path Optimization**: Invented **Multi-Source Multi-Sink Path Optimization**, achieving **100% prerequisite integrity** and **0.9644 PathSim** across 5 university-level STEM curricula.
+- **Persistence & Serving**: Powered by **FastAPI** and **MongoDB Atlas**.

@@ -1,0 +1,21 @@
+---
+title: "langrag: Voice-Enabled Multilingual RAG with Qdrant & BM25"
+publishedAt: "2026-08-22"
+updatedAt: "2026-08-22"
+author: "Manjeet Arvind Singh"
+summary: "Building a hybrid dense + sparse retrieval pipeline over AI4Bharat multilingual MS MARCO with speech-to-text and hallucination checks."
+---
+
+# langrag: Voice-Enabled Multilingual RAG
+
+**langrag** ([GitHub](https://github.com/ManjeetMMIV/task2) · [Live Demo](https://task2-phi-kohl.vercel.app/)) unifies spoken and text queries into a single multilingual retrieval-augmented generation pipeline over `ai4bharat/msmarco-xi`.
+
+## How the Pipeline Works
+
+1. **Speech Transcription**: Audio input is transcribed via **ElevenLabs STT** before entering the retrieval workflow.
+2. **Hybrid Retrieval**: Queries hit both a dense vector index (**Qdrant Cloud**) and a lexical sparse index (**BM25**) for stronger recall across multilingual queries.
+3. **Relevance & Hallucination Guardrails**: Retrieved passages are verified for relevance and groundedness before returning the final response.
+
+## Tech Stack
+
+`Python` · `TypeScript` · `Qdrant Cloud` · `BM25` · `ElevenLabs STT` · `Docker`

@@ -1,0 +1,17 @@
+---
+title: "Real-Time Deepfake Detection with EfficientNet-B4, Bi-LSTM & TTA"
+publishedAt: "2026-08-02"
+updatedAt: "2026-08-02"
+author: "Manjeet Arvind Singh"
+summary: "Architecting an end-to-end video-stream deepfake classifier achieving 94% precision across 7,260 multi-benchmark videos."
+---
+
+# Deepfake Detection System
+
+**Deepfake Detection System** ([GitHub](https://github.com/ManjeetMMIV/DeepFakeDetection)) is an end-to-end computer vision inference pipeline built with **PyTorch** and deployed on **Hugging Face Spaces** for real-time video-stream classification.
+
+## Architecture & Results
+
+- **Spatial-Temporal Modeling**: Combines an **EfficientNet-B4** frame encoder with a **Bidirectional LSTM** sequence model and **Test-Time Augmentation (TTA)**.
+- **Multi-Benchmark Generalization**: Evaluated across **7,260 multi-benchmark videos**, achieving **94% precision** and **74.52% validation accuracy**.
+- **Production Packaging**: Containerized with **Docker** and served for interactive real-time web inference.

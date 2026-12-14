@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="bg-df" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f0c14"/>
+      <stop offset="100%" stop-color="#2a0a14"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg-df)"/>
+  <!-- Frame Scanner -->
+  <rect x="90" y="105" width="175" height="190" rx="14" fill="#18181b" stroke="#f43f5e" stroke-width="2"/>
+  <circle cx="177" cy="178" r="34" stroke="#fda4af" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M135 250 C150 225, 205 225, 220 250" stroke="#fda4af" stroke-width="2"/>
+  <text x="177" y="280" text-anchor="middle" fill="#fecdd3" font-family="ui-monospace, monospace" font-size="11">Video Frames</text>
+  <path d="M275 200H325" stroke="#fb7185" stroke-width="2.5"/>
+  <!-- EfficientNet-B4 -->
+  <rect x="330" y="135" width="150" height="130" rx="14" fill="#1f1221" stroke="#c084fc" stroke-width="2"/>
+  <text x="405" y="190" text-anchor="middle" fill="#f3e8ff" font-family="ui-sans-serif, system-ui" font-size="14" font-weight="700">EfficientNet-B4</text>
+  <text x="405" y="216" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, monospace" font-size="11">Spatial CNN</text>
+  <path d="M485 200H535" stroke="#fb7185" stroke-width="2.5"/>
+  <!-- Bi-LSTM -->
+  <rect x="540" y="135" width="165" height="130" rx="14" fill="#1f1221" stroke="#38bdf8" stroke-width="2"/>
+  <text x="622" y="190" text-anchor="middle" fill="#e0f2fe" font-family="ui-sans-serif, system-ui" font-size="14" font-weight="700">Bi-LSTM</text>
+  <text x="622" y="216" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="11">Temporal Classifier</text>
+  <rect x="32" y="28" width="198" height="28" rx="14" fill="#4c0519" stroke="#fb7185" stroke-opacity="0.5"/>
+  <text x="131" y="46" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui" font-size="12" font-weight="600">DeepFake Detection · PyTorch</text>
+</svg>
